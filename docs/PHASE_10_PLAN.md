@@ -2,7 +2,7 @@
 
 Hedef: oyuncuyu oyunda tutan, her hafta "bir şey olan" bir döngü. Kural: gerçek
 para, reklam, bekleme süresi, pay-to-win YOK; her şey kurgusal ve kararla
-ilerler (CLAUDE.md 8-9). Bahis ve at yarışı **kurgusal oyun parasıyla** ve
+ilerler (telif ve para kazanma kuralları). Bahis ve at yarışı **kurgusal oyun parasıyla** ve
 **sonuçlarıyla birlikte** (ceza, itibar kaybı, yardım) işlenir; amaç özendirmek
 değil, "fazlası zarar" mesajını oyun içinde yaşatmaktır.
 
@@ -42,7 +42,7 @@ Her alt faz kendi commit'i ve onayıyla ilerler.
 > Uygulama notları: yarış Flame yerine Flutter `CustomPainter` ile animasyonlu;
 > haftada bir yarış, "bahissiz izle" seçeneği var, bahisli oynamak şans
 > alışkanlığını artırır. At isimleri kurgusal futbol esprileri (gerçek kişi
-> adlarının kelime oyunu değil; CLAUDE.md kural 8).
+> adlarının kelime oyunu değil; telif kuralı).
 
 ## 10d — Tutundurma ✅
 - Haftalık **hedefler** (3 hedef: gol, reyting, takipçi, taraftar...) ve ödülü
